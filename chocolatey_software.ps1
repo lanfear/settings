@@ -72,6 +72,9 @@ Function Install-Software()
     Invoke-Expression 'choco install  -y windirstat --no-progress'
     Invoke-Expression 'choco install  -y wsl2 --no-progress'
     Invoke-Expression 'choco install  -y exiftool --no-progress'
+    Invoke-Expression 'choco install  -y claude --no-progress'
+    Invoke-Expression 'choco install  -y claude-code --no-progress'
+
     
     # optional, for my push-to-talk script setup
     Invoke-Expression 'choco install  -y autohotkey --no-progress'
