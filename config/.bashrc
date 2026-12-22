@@ -1,9 +1,9 @@
 # Git aliases
 alias gs='git status -sb'
-alias gcc='git checkout'
+alias gco='git checkout'
 alias gcm='git checkout master'
 alias gaa='git add --all'
-alias gc='git commit -m $2'
+alias gc='git commit -m'
 alias push='git push'
 alias gpo='git push origin'
 alias pull='git pull'
@@ -17,7 +17,6 @@ alias gla='git la'
 alias gm='git merge'
 
 # Bash aliases
-alias .='cd .'
 alias ..='cd ..'
 alias ...='cd ../../'
 alias ....='cd ../../../'
@@ -30,8 +29,11 @@ alias ll.='ls -la'
 alias lls='ls -la --sort=size'
 alias llt='ls -la --sort=time'
 alias rm='rm -iv'
-alias work='cd /c/repos'
-alias gitcd='cd /c/projects/git/'
+# Windows (Git Bash) only
+if [[ $OSTYPE == msys* ]]; then
+    alias work='cd /c/repos'
+    alias gitcd='cd /c/projects/git/'
+fi
 
 # Bash shell settings
 # Typing a directory name just by itself will automatically change into that directory.
@@ -40,7 +42,7 @@ shopt -s autocd
 # Automatically fix directory name typos when changing directory.
 shopt -s cdspell
 
-# Automatically expand directory globs and fix directory name typos whilst completing. 
+# Automatically expand directory globs and fix directory name typos whilst completing.
 # Note, this works in conjuction with the cdspell option listed above.
 shopt -s direxpand dirspell
 

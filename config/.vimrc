@@ -35,7 +35,9 @@ set encoding=utf-8
 
 " Whitespace
 set wrap
-set textwidth=79
+" Hard-wrap at 79 only in prose; 0 elsewhere so long config lines are never split
+set textwidth=0
+autocmd FileType text,markdown setlocal textwidth=79
 set formatoptions=tcqrn1
 set tabstop=2
 set shiftwidth=2
