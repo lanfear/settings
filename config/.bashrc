@@ -31,8 +31,8 @@ alias llt='ls -la --sort=time'
 alias rm='rm -iv'
 # Windows (Git Bash) only
 if [[ $OSTYPE == msys* ]]; then
-  alias work='cd /c/repos'
-  alias gitcd='cd /c/projects/git/'
+    alias work='cd /c/repos'
+    alias gitcd='cd /c/projects/git/'
 fi
 
 # Bash shell settings
@@ -42,7 +42,7 @@ shopt -s autocd
 # Automatically fix directory name typos when changing directory.
 shopt -s cdspell
 
-# Automatically expand directory globs and fix directory name typos whilst completing. 
+# Automatically expand directory globs and fix directory name typos whilst completing.
 # Note, this works in conjuction with the cdspell option listed above.
 shopt -s direxpand dirspell
 

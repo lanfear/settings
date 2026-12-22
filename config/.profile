@@ -1,6 +1,6 @@
 # because vscode doesnt src this by default
 if [ -f ~/.bashrc ]; then
-   source ~/.bashrc
+    source ~/.bashrc
 fi
 
 if [ "$TERM_PROGRAM" == "vscode" ]; then
